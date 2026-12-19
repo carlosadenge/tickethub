@@ -2,7 +2,10 @@
 
 An event ticketing platform built for the Kenyan market. Organizers create events, buyers pay with **M-Pesa**, and every ticket is delivered as a unique **QR code** that gate staff scan to let people in.
 
-**Live demo:** COMING SOON
+**Live demo:** **Live demo:** [tickethub-inky.vercel.app](https://tickethub-inky.vercel.app/)
+
+> The backend runs on a free plan that sleeps when idle, so the **first load can take up to a minute**. M-Pesa runs in Safaricom's **sandbox**, so no real money moves.
+
 **Built by:** [Carlos Adenge](https://carlosadenge.github.io/)
 
 ## Features
