@@ -9,7 +9,19 @@ const ticketRoutes = require("./routes/ticketRoutes");
 
 const app = express();
 
-app.use(cors());
+const allowedOrigins = [process.env.CLIENT_URL, "http://localhost:5173"].filter(Boolean);
+
+app.use(
+  cors({
+    origin: (origin, callback) => {
+      // No origin means a server-to-server call (like Safaricom's callback) or an API tool
+      if (!origin || allowedOrigins.includes(origin)) {
+        return callback(null, true);
+      }
+      callback(null, false);
+    },
+  })
+);
 app.use(express.json());
 
 app.get("/", (req, res) => {
